@@ -1,0 +1,7 @@
+Build (no Visual Studio needed) - produces a 32-bit dinput8.dll:
+
+  pip install ziglang
+  python3 -m ziglang cc -target x86-windows-gnu -shared -O2 -o dinput8.dll zh_fix.c -luser32 -lkernel32 -lgdi32
+
+(Any 32-bit MinGW-w64 gcc works as well:  i686-w64-mingw32-gcc -shared -O2 -o dinput8.dll zh_fix.c -luser32 -lkernel32 -lgdi32)
+The DLL must be 32-bit: Zero Hour is a 32-bit game.
