@@ -4,6 +4,16 @@ Fixes the **"Technical Difficulties... serious error"** crash and the **black sc
 C&C Generals - Zero Hour shows when you alt-tab (or minimize) out of fullscreen, plus the
 fullscreen window that refuses to let go of your desktop.
 
+> ## ⚠️ Disclaimer - read before installing
+>
+> This package changes the game camera so you can **zoom out much further** (max zoom 570 instead of 310).
+> **In single-player (campaign) this can ruin the experience**, because the screen is zoomed out far beyond
+> what the missions were designed for. **Please do not install this if you do not play Generals Zero Hour in
+> skirmish mode.**
+>
+> The alt-tab fix itself does not touch the camera. If you only want the crash fix, install `dinput8.dll`
+> and `ZH_Fix.ini` and **skip `Data\INI\GameData.ini`** (that file is the only thing that zooms the camera out).
+
 **Fix by Ibo, who identified the cause and fixed the bugs** (built together with Claude).
 
 - Works on the **Steam** build of Zero Hour (tested) and finds its patch sites by byte signature,
