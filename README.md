@@ -4,6 +4,8 @@ Fixes the **"Technical Difficulties... serious error"** crash and the **black sc
 C&C Generals - Zero Hour shows when you alt-tab (or minimize) out of fullscreen, plus the
 fullscreen window that refuses to let go of your desktop.
 
+**Download:** [ZH_AltTab_Fix_by_Ibo_v2.0.zip](ZH_AltTab_Fix_by_Ibo_v2.0.zip?raw=true) (click, the download starts). Then follow the install steps below.
+
 > ## ⚠️ Disclaimer - read before installing
 >
 > This package changes the game camera so you can **zoom out much further** (max zoom 570 instead of 310).
