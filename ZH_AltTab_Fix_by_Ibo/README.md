@@ -116,5 +116,5 @@ See `source/BUILD.txt`. One command with `ziglang` or MinGW-w64 (32-bit).
 
 ## Credits
 
-Fix by **Ibo**, who identified the cause and fixed the bugs. Reverse engineering and code written together with Claude (Anthropic).
+Fix by **Ibo**, who identified the cause and fixed the bugs. Code written together with Claude (Anthropic).
 MIT licensed - see `LICENSE`. Not affiliated with EA. Command & Conquer and Generals are trademarks of Electronic Arts.
